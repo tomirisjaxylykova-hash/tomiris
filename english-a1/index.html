@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ағылшынша A1: 20 күндік курс</title>
+<meta name="claude:search" content="A1 деңгейіндегі ағылшын тілі курсы, қазақша түсіндірмемен, 8 жасар балаға арналған. 20 күн, әр күнде 30 минуттық сабақ: сөздік, грамматика, тыңдалым, оқылым, айтылым, жазылым. Үй жұмысы автоматты тексеріледі, қателер дәптері мен қорытынды тест бар. Дәптер торы мен стикерлер стиліндегі балалар оқу қосымшасы.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&family=Patrick+Hand&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f8ff,#10172a);--grid:light-dark(#d9e5f7,#1b2643);--card:light-dark(#fff,#18213a);--ink:light-dark(#1b2236,#eef2ff);--mut:light-dark(#5b6478,#a7b1cd);--tom:#ff5b3a;--sky:#2f7cf6;--sun:#ffc933;--ok:light-dark(#178a4a,#4fd18b);--bad:light-dark(#d92f2f,#ff7b7b);--line:light-dark(#1b2236,#c9d3ef)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg) repeating-linear-gradient(0deg,transparent 0 27px,var(--grid) 27px 28px),repeating-linear-gradient(90deg,transparent 0 27px,var(--grid) 27px 28px);background-color:var(--bg);color:var(--ink);font:17px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
+.en{font-family:"Patrick Hand",Rubik,cursive;letter-spacing:.01em}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--tom);color:#fff;border-bottom:4px solid #1b2236}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;padding-block:16px 14px}
+header h1{margin:0;font-size:clamp(28px,5vw,44px);line-height:1.05;font-weight:800}
+header h1 small{display:block;font-size:16px;font-weight:500;opacity:.92;margin-top:4px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-left:auto}
+nav a{color:#1b2236;background:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:9px 14px;border-radius:12px 4px 12px 4px;border:2px solid #1b2236;min-height:44px;display:inline-flex;align-items:center}
+nav a.on{background:var(--sun)}
+</style>
+<header><div class="wrap">
+<h1>Ағылшынша A1 <small>8 жастағы балаға арналған 20 күндік курс · күніне 30 минут</small></h1>
+<nav id="nav">
+<a href="#home">Сабақтар</a>
+<a href="#mistakes">Қателер дәптері</a>
+<a href="#book">Кітапша</a>
+<a href="#test">Қорытынды тест</a>
+<a href="#parent">Ата-анаға</a>
+</nav>
+</div></header>
+
+<style>
+main{padding:26px 0 60px}
+.card{background:var(--card);border:2.5px solid var(--line);border-radius:18px 6px 18px 6px;padding:22px;position:relative}
+.tape::before{content:"";position:absolute;top:-13px;left:50%;width:110px;height:26px;margin-left:-55px;background:var(--sun);opacity:.85;transform:rotate(-3deg);border-radius:2px}
+.btn{border:2.5px solid #1b2236;background:var(--sun);color:#1b2236;font-weight:700;border-radius:14px 4px 14px 4px;padding:10px 18px;min-height:46px;font-size:17px}
+.btn.b{background:var(--sky);color:#fff}.btn.r{background:var(--tom);color:#fff}.btn.g{background:var(--card);color:var(--ink);border-color:var(--line)}
+.btn:disabled{opacity:.45;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+h2{font-size:clamp(26px,4vw,36px);line-height:1.1;margin:0 0 12px}
+h3{font-size:21px;margin:0 0 8px}
+.mut{color:var(--mut)}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:26px;align-items:start}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr)}}
+.plan{display:flex;height:34px;border:2.5px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0 6px}
+.plan div{display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:#1b2236;white-space:nowrap;overflow:hidden}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.map{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:16px 12px}
+.st{background:var(--card);border:2.5px solid var(--line);border-radius:16px 5px 16px 5px;padding:10px 10px 8px;text-align:left;min-height:108px;display:flex;flex-direction:column;gap:2px;transition:transform .15s}
+.st:nth-child(3n+1){transform:rotate(-1.5deg)}.st:nth-child(3n+2){transform:rotate(1.2deg)}
+.st:hover{transform:rotate(0) translateY(-3px)}
+.st b{font-size:30px;line-height:1;font-weight:800;color:var(--tom)}
+.st span{font-size:14px;line-height:1.25}
+.st em{font-style:normal;font-size:13px;color:var(--mut);margin-top:auto}
+.st.done{background:light-dark(#fff6d6,#2a2a1c)}
+.st.now{border-color:var(--sky);box-shadow:0 0 0 4px color-mix(in srgb,var(--sky) 35%,transparent)}
+.stars{color:#e6a400;letter-spacing:1px}
+.hwlink{font-size:13px;font-weight:700;color:var(--sky)}
+.sec{margin-top:34px}
+</style>
+<main><div class="wrap" id="v"><p>Жүктелуде…</p></div></main>
+
+<style>
+.top{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-bottom:16px}
+.top h2{margin:0;flex:1 1 300px}
+.chip{display:inline-block;font-size:14px;font-weight:700;padding:4px 12px;border-radius:20px;color:#1b2236}
+.timer{font-weight:800;font-size:22px;font-variant-numeric:tabular-nums;border:2.5px solid var(--line);border-radius:12px;padding:4px 12px;background:var(--card)}
+.bar{height:12px;background:var(--grid);border-radius:8px;overflow:hidden;margin-bottom:18px}
+.bar div{height:100%;background:var(--tom);transition:width .3s}
+.stage{max-width:760px;margin:0 auto}
+.q{font-size:22px;font-weight:600;margin:4px 0 16px}
+.q .en{font-size:28px}
+.pic{font-size:96px;line-height:1.1;text-align:center}
+.big{font-size:52px;text-align:center;line-height:1.1}
+.kk{font-size:22px;text-align:center;color:var(--mut)}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.opt{background:var(--card);border:2.5px solid var(--line);border-radius:14px 5px 14px 5px;padding:14px;font-size:21px;min-height:60px;text-align:center}
+.opt.pc{font-size:46px;padding:8px}
+.opt.okk{background:color-mix(in srgb,var(--ok) 22%,var(--card));border-color:var(--ok)}
+.opt.no{background:color-mix(in srgb,var(--bad) 18%,var(--card));border-color:var(--bad)}
+.opt.sel{border-color:var(--sky);background:color-mix(in srgb,var(--sky) 15%,var(--card))}
+.passage{background:light-dark(#fffbe8,#232a40);border:2px dashed var(--line);border-radius:12px;padding:14px 16px;font-size:22px;line-height:1.5;margin-bottom:14px}
+.spk{width:64px;height:64px;border-radius:50%;border:2.5px solid #1b2236;background:var(--sky);display:inline-flex;align-items:center;justify-content:center;flex:none}
+.spk.sm{width:44px;height:44px}
+.spk svg{width:55%;height:55%;fill:#fff}
+.spk.mic{background:var(--tom)}.spk.mic.on{animation:pulse 1s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 10px color-mix(in srgb,var(--tom) 30%,transparent)}}
+.fb{margin-top:16px;border-radius:14px;padding:14px 16px;border:2.5px solid}
+.fb.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 14%,var(--card))}
+.fb.no{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 12%,var(--card))}
+.fb b{font-size:20px}
+.inp{width:100%;font-size:24px;padding:12px 14px;border:2.5px solid var(--line);border-radius:12px;background:var(--card)}
+.tiles{display:flex;flex-wrap:wrap;gap:8px;min-height:58px;padding:8px;border:2.5px dashed var(--line);border-radius:12px;margin-bottom:12px}
+.tile{font-family:"Patrick Hand",Rubik,cursive;font-size:24px;padding:6px 14px;border:2.5px solid var(--line);border-radius:10px;background:var(--card);min-height:44px}
+.tile.u{background:var(--sun);color:#1b2236;border-color:#1b2236}
+.match{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px 16px}
+.match .col{display:flex;flex-direction:column;gap:10px}
+.act{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
+.ex{display:flex;gap:12px;align-items:center;padding:8px 0;border-top:1.5px dashed var(--grid)}
+.ex .en{font-size:24px}
+.shake{animation:sh .35s}
+@keyframes sh{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.res li{margin:6px 0}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 10px;border-bottom:1.5px solid var(--grid);vertical-align:top}
+.skb{display:grid;grid-template-columns:120px minmax(0,1fr) 52px;gap:8px;align-items:center;margin:8px 0}
+.skb .t{height:18px;background:var(--grid);border-radius:9px;overflow:hidden}
+.skb .t div{height:100%}
+.abc{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:8px}
+.abc button{font-family:"Patrick Hand",Rubik,cursive;font-size:28px;background:var(--card);border:2.5px solid var(--line);border-radius:12px;min-height:60px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+details summary{cursor:pointer;font-weight:700;min-height:32px}
+.okc{color:var(--ok);font-weight:700}.noc{color:var(--bad);font-weight:700}
+</style>
+
+<script>
+{
+/* ---------- ереже түсіндірмелері (қате кезінде көрсетіледі) ---------- */
+const RULES={
+intro:"Өзіңді таныстыру: «My name is …» — «Менің атым …». «What is your name?» — «Сенің атың кім?».",
+age:"Жасты айту: «How old are you?» — «Неше жастасың?». Жауабы: «I am eight.» немесе «I am eight years old.» (am сөзін ұмытпа!)",
+num:"Сандарды есте сақта: 13–19 соңы -teen (thirteen), ондықтардың соңы -ty (thirty). 11 — eleven, 12 — twelve, 40 — forty (u әрпі жоқ).",
+adj:"Сын есім (түс, өлшем) заттың АЛДЫНДА тұрады: a red ball — қызыл доп. «a ball red» деп айтпаймыз.",
+be:"am / is / are: I → am. He, she, it → is. You, we, they → are. Мысалы: She is my sister. We are friends.",
+neg:"Терістеу: I am not, he isn't (is not), they aren't (are not). Сұраққа қысқа жауап: Is she happy? — Yes, she is. / No, she isn't.",
+this:"This — мынау (жақын, біреу). That — анау (алыс, біреу). These — мыналар (жақын, көп). Those — аналар (алыс, көп).",
+a:"a / an: дауысты әріптен (a, e, i, o, u) басталса — an: an apple, an egg. Басқасында — a: a book, a pen.",
+pl:"Көпше түр: соңына -s: book → books. box → boxes. Ерекше сөздер: man → men, woman → women, child → children.",
+q:"Сұрақ сөздер: What — не? Where — қайда? Who — кім? How old — неше жаста? How — қалай? When — қашан?",
+there:"There is — біреу бар: There is a lamp. There are — көп бар: There are two chairs. Сұрақ: Is there…? — Yes, there is.",
+prep:"in — ішінде (in the box), on — үстінде (on the table), under — астында (under the bed), at — уақытта (at 7 o'clock).",
+like:"I like — ұнайды. I don't like — ұнамайды. Do you like…? — Yes, I do. / No, I don't.",
+ps:"Present Simple — күнде болатын іс. I / you / we / they + етістік (өзгермейді): I play, we read. Терістеу: I don't play.",
+ps3:"He / she / it болса етістікке -s қосылады: she plays, he likes. go → goes, watch → watches, have → has. Бірақ doesn't-тан кейін -s жоқ: She doesn't like tea.",
+doq:"Сұрақ: Do you play? — Yes, I do. / No, I don't. He / she / it: Does she play? — Yes, she does. / No, she doesn't. Does тұрса, етістікке -s қоспаймыз.",
+place:"Орынды айту: Where is the park? — It is near the school (мектептің жанында) / next to the bank (банктің қасында).",
+poss:"'s — біреудікі: Sarah's book — Сараның кітабы, my mum's job — анамның жұмысы. Қазақшадағы -ның/-нің сияқты.",
+can:"can — істей аламын: I can swim. can't — істей алмаймын: I can't fly. can-нан кейін етістік өзгермейді: She can sing (sings емес). Can you…? — Yes, I can. / No, I can't.",
+time:"Уақыт сөздері: every day — күнде, today — бүгін, tomorrow — ертең, yesterday — кеше, once a week — аптасына бір рет.",
+past:"Кеше болған іс (өткен шақ): am/is → was, are → were, go → went, have → had, do → did, see → saw, eat → ate. Yesterday I went to the park.",
+v:"Сөзді суретпен бірге есте сақта: 🔊 батырмасын басып тыңда да, дауыстап 3 рет қайтала.",
+lis:"Тыңдағанда әр сөзге құлақ сал. 🔊 батырмасын тағы басып, баяу тыңдап көр.",
+read:"Мәтінді тағы бір рет оқы. Жауап мәтіннің ішінде тұр, сол сөздерді ізде!",
+write:"Үлгі бойынша жаз: сөздердің ретін сақта, сөздерді бос орынмен бөл.",
+spell:"Сөзді әріптеп жаз. Тыңдап, әр дыбысқа мұқият бол."
+};
+const TAGN={intro:"Таныстыру",age:"Жасты айту",num:"Сандар",adj:"Сын есім",be:"am / is / are",neg:"Терістеу (not)",this:"This / That / These / Those",a:"a / an",pl:"Көпше түр",q:"Сұрақ сөздер",there:"There is / There are",prep:"in / on / under / at",like:"I like / I don't like",ps:"Present Simple",ps3:"He / she + -s",doq:"Do / Does сұрақтары",place:"Қаладағы орындар",poss:"Possessive 's",can:"Can / can't",time:"Уақыт сөздері",past:"Өткен шақ (went, had)",v:"Сөздік",lis:"Тыңдалым",read:"Оқылым",write:"Жазылым",spell:"Сөзді жазу"};
+const SK={v:["Сөздік","#ffc933"],g:["Грамматика","#ff8a6b"],l:["Тыңдалым","#7fb2ff"],r:["Оқылым","#b39cff"],s:["Айтылым","#ff9fcf"],w:["Жазылым","#8ee0b4"]};
+const PLAN=[["v",8],["g",7],["l",4],["r",4],["s",4],["w",3]];
+
+/* ---------- 20 күндік бағдарлама ---------- */
+const DAYS=[
+{en:"Hello!",kk:"Сәлемдесу және әліпби",tag:"intro",
+w:"hello|сәлем|👋;hi|сәлем (жай)|🙋;good morning|қайырлы таң|🌅;good evening|қайырлы кеш|🌆;goodbye|сау бол|🚪;name|есім, ат|📛;yes|иә|✅;no|жоқ|❌;thank you|рақмет|🙏",
+rule:RULES.intro,ex:[["My name is Aru.","Менің атым Ару."],["What is your name?","Сенің атың кім?"],["Nice to meet you!","Танысқаныма қуаныштымын!"]],
+L:[["l","A",["A","E","I"],"Қай әріп айтылды?"],["l","G",["G","J","Z"],"Қай әріп айтылды?"],["l","R",["R","A","L"],"Қай әріп айтылды?"],
+["m","What is your name?",["My name is Aru.","I name Aru.","Name is my Aru."]],
+["m","Таңертең кездескенде не дейміз?",["Good morning!","Good evening!","Goodbye!"],"morning — таң. Good morning — қайырлы таң.","v"],
+["r","Hi! My name is Tom. I am from England. Goodbye!",[["What is his name?",["Tom","Aru","England"]],["Where is he from?",["England","Kazakhstan","Tom"]]]],
+["s","Hello! My name is Aru.","Сәлем! Менің атым Ару."],["s","Good morning!","Қайырлы таң!"],
+["o","My name is Aru","Менің атым Ару"],["f","Өз атыңды жаз: My name is …","^my name is \\S+","My name is Aru."]],
+H:[["m","«Сау бол» ағылшынша қалай?",["Goodbye","Hello","Thank you"],"goodbye — сау бол.","v"],["l","thank you",["🙏","👋","❌"]],["t","Аудар: «иә»",["yes"],"yes — иә, no — жоқ.","v"],["o","What is your name","Сенің атың кім"],["l","B",["B","D","P"],"Қай әріп айтылды?"],["f","Жаз: «Сәлем! Менің атым …»","^(hello|hi) my name is \\S+","Hello! My name is Aru."]]},
+
+{en:"Numbers 0–10",kk:"Сандар 0–10, жасыңды айту",tag:"age",
+w:"zero|нөл|0;one|бір|1;two|екі|2;three|үш|3;four|төрт|4;five|бес|5;six|алты|6;seven|жеті|7;eight|сегіз|8;nine|тоғыз|9;ten|он|10",
+rule:RULES.age,ex:[["How old are you?","Неше жастасың?"],["I am eight.","Мен сегіз жастамын."],["She is ten years old.","Ол он жаста."]],
+L:[["l","seven",["7","1","9"]],["l","three",["3","8","2"]],["m","2 + 3 = ?",["five","four","six"],"two + three = five","num"],
+["m","How old are you?",["I am eight.","I eight.","I am eight old."]],["t","Сөзбен жаз: 4",["four"],null,"num"],["t","Сөзбен жаз: 9",["nine"],null,"num"],
+["r","I am Dana. I am nine. My brother is six.",[["How old is Dana?",["nine","six","ten"]],["How old is her brother?",["six","nine","two"]]]],
+["s","I am eight years old.","Мен сегіз жастамын."],["s","One, two, three, four, five.","Бір, екі, үш, төрт, бес."],["f","Жасыңды жаз: I am …","^i am \\S+( years old)?$","I am eight years old."]],
+H:[["l","ten",["10","2","6"]],["m","6 − 1 = ?",["five","six","one"],"six − one = five","num"],["t","Сөзбен жаз: 8",["eight"],null,"num"],["o","I am eight years old","Мен сегіз жастамын"],["l","zero",["0","10","2"]],["m","«Неше жастасың?»",["How old are you?","What is your name?","How are you?"],null,"q"]]},
+
+{en:"Numbers 11–20",kk:"Сандар 11–20",tag:"num",
+w:"eleven|он бір|11;twelve|он екі|12;thirteen|он үш|13;fourteen|он төрт|14;fifteen|он бес|15;sixteen|он алты|16;seventeen|он жеті|17;eighteen|он сегіз|18;nineteen|он тоғыз|19;twenty|жиырма|20",
+rule:"13–19 сандарының соңы -teen: thirteen, fourteen, fifteen… Бірақ 11 — eleven, 12 — twelve, 20 — twenty. Абайла: thirteen (13) мен thirty (30) әртүрлі!",ex:[["thirteen — 13","он үш"],["fifteen — 15","он бес"],["twenty — 20","жиырма"]],
+L:[["l","fifteen",["15","50","5"]],["l","twelve",["12","20","2"]],["m","10 + 10 = ?",["twenty","twelve","ten"]],["m","11 = ?",["eleven","twelve","one-one"]],
+["t","Сөзбен жаз: 13",["thirteen"]],["t","Сөзбен жаз: 16",["sixteen"]],
+["r","There are twenty children in my class: twelve girls and eight boys.",[["How many girls are there?",["twelve","eight","twenty"]],["How many boys are there?",["eight","twelve","two"]]]],
+["s","Eleven, twelve, thirteen, fourteen, fifteen.","Он бір, он екі, он үш, он төрт, он бес."],["s","My sister is fourteen.","Менің әпкем он төрт жаста."],["f","Сөзбен жаз: 17 және 19","^seventeen (and )?nineteen$","seventeen and nineteen"]],
+H:[["l","eighteen",["18","80","8"]],["m","20 − 5 = ?",["fifteen","fifty","five"]],["t","Сөзбен жаз: 11",["eleven"]],["t","Сөзбен жаз: 14",["fourteen"]],["l","nineteen",["19","90","9"]],["o","My brother is twelve","Менің ағам он екі жаста"]]},
+
+{en:"Colours",kk:"Түстер",tag:"adj",
+w:"red|қызыл|🔴;blue|көк|🔵;green|жасыл|🟢;yellow|сары|🟡;black|қара|⚫;white|ақ|⚪;orange|қызғылт сары|🟠;pink|қызғылт|🩷;purple|күлгін|🟣;brown|қоңыр|🟤",
+rule:"Түсті айту: «It is red.» — «Ол қызыл.» Сұрақ: «What colour is it?» — «Ол қандай түсті?». "+RULES.adj,ex:[["It is blue.","Ол көк."],["a green apple","жасыл алма"],["What colour is it?","Ол қандай түсті?"]],
+L:[["l","yellow",["🟡","🔴","🔵"]],["l","purple",["🟣","🟤","🩷"]],["m","The sky is …",["blue","green","red"],"sky — аспан. Аспан көк: The sky is blue.","v"],
+["m","Дұрысын тап:",["a red ball","a ball red","red a ball"]],["m","🍌 What colour is it?",["It is yellow.","It yellow.","Is it yellow."],"Сөйлемде is болуы керек: It is yellow.","be"],
+["r","My cat is black and white. My dog is brown. I like pink.",[["What colour is the dog?",["brown","black","pink"]],["What colour is the cat?",["black and white","brown","pink"]]]],
+["s","My favourite colour is blue.","Менің сүйікті түсім — көк."],["s","It is a red apple.","Бұл — қызыл алма."],["t","Аудар: «жасыл»",["green"],null,"v"],["f","Сүйікті түсіңді жаз: My favourite colour is …","^my favou?rite colou?r is \\S+$","My favourite colour is pink."]],
+H:[["l","white",["⚪","⚫","🟠"]],["t","Аудар: «қара»",["black"],null,"v"],["m","Дұрысын тап:",["a blue bag","a bag blue","blue bag a"]],["l","orange",["🟠","🟡","🟣"]],["m","🍏 What colour is it?",["It is green.","It is red.","It is pink."],"🍏 — жасыл алма: green.","v"],["f","Сөйлем жаз: It is … (кез келген түс)","^it is (red|blue|green|yellow|black|white|orange|pink|purple|brown)$","It is red."]]},
+
+{en:"My family",kk:"Отбасы, am / is / are",tag:"be",
+w:"mother|ана, мама|👩;father|әке|👨;sister|әпке, сіңлі|👧;brother|аға, іні|👦;grandmother|әже|👵;grandfather|ата|👴;baby|сәби|👶;friend|дос|🤝;family|отбасы|👨‍👩‍👧",
+rule:RULES.be,ex:[["I am a girl.","Мен қыз баламын."],["He is my father.","Ол — менің әкем."],["You are my friend.","Сен — менің досымсың."]],
+L:[["m","I ___ happy.",["am","is","are"]],["m","She ___ my sister.",["is","am","are"]],["m","You ___ my friend.",["are","is","am"]],["m","He ___ my grandfather.",["is","are","am"]],
+["l","grandmother",["👵","👴","👶"]],
+["r","This is my family. My mother is Aigerim. My father is Nurlan. I have a brother. He is five.",[["Who is Nurlan?",["the father","the mother","the brother"]],["How old is the brother?",["five","four","six"]]]],
+["s","This is my mother.","Бұл — менің анам."],["s","He is my brother.","Ол — менің ағам."],["o","She is my sister","Ол — менің әпкем"],["t","Толтыр: My father ___ a teacher.",["is"]]],
+H:[["m","My cat ___ black.",["is","are","am"]],["m","We ___ a family.",["are","is","am"]],["t","Толтыр: I ___ Aru.",["am"]],["l","father",["👨","👩","👦"]],["o","He is my friend","Ол — менің досым"],["f","Отбасың туралы бір сөйлем: My mother is … / My father is …","^my (mother|father|sister|brother|grandmother|grandfather|mum|dad|mom) is .+","My mother is a doctor."]]},
+
+{en:"Happy or sad?",kk:"Сын есімдер, not",tag:"neg",
+w:"happy|қуанышты|😀;sad|мұңды|😢;big|үлкен|🐘;small|кішкентай|🐭;good|жақсы|👍;bad|жаман|👎;new|жаңа|✨;old|ескі, кәрі|🏚️;nice|әдемі, жақсы|🌸;friendly|мейірімді|🤗",
+rule:"We are, they are — көпшеде. "+RULES.neg,ex:[["They are friends.","Олар — достар."],["I am not sad.","Мен мұңды емеспін."],["Is it big? — Yes, it is.","Ол үлкен бе? — Иә."]],
+L:[["m","They ___ my friends.",["are","is","am"],null,"be"],["m","The elephant is ___.",["big","small","sad"],"elephant — піл. Піл үлкен: big.","v"],["m","Is she happy? — Yes, she ___.",["is","does","are"]],
+["m","I ___ sad. I am happy!",["am not","is not","are not"]],["l","sad",["😢","😀","👍"]],["l","small",["🐭","🐘","✨"]],
+["r","My dog is big and friendly. My cat is small. They are not sad. They are happy!",[["Is the dog big?",["Yes, it is.","No, it isn't."]],["Are they sad?",["No, they aren't.","Yes, they are."]]]],
+["s","We are happy.","Біз қуаныштымыз."],["s","My bag is not new.","Менің сөмкем жаңа емес."],["t","Аудар: «үлкен»",["big"],null,"v"],["o","They are not sad","Олар мұңды емес"]],
+H:[["m","We ___ students.",["are","is","am"],null,"be"],["m","He ___ sad. He is happy.",["isn't","aren't","am not"]],["t","Қарама-қарсы сөзді жаз: big ↔ ___",["small"],"big — үлкен, small — кішкентай.","v"],["t","Қарама-қарсы сөзді жаз: good ↔ ___",["bad"],"good — жақсы, bad — жаман.","v"],["l","happy",["😀","😢","👎"]],["f","Сөйлем жаз: I am … (қандайсың?)","^i am (not )?\\S+$","I am happy."]]},
+
+{en:"My things",kk:"Заттар, a / an, this / that",tag:"this",
+w:"book|кітап|📕;pen|қалам|🖊️;pencil|қарындаш|✏️;bag|сөмке|🎒;phone|телефон|📱;key|кілт|🔑;door|есік|🚪;window|терезе|🪟;chair|орындық|🪑;apple|алма|🍎",
+rule:"This — мынау (жақын). That — анау (алыс). "+RULES.a,ex:[["This is a pen.","Мынау — қалам."],["That is a door.","Анау — есік."],["an apple","бір алма"]],
+L:[["m","Мынау — кітап.",["This is a book.","That is a book.","This is book."]],["m","Анау — терезе (алыста).",["That is a window.","This is a window.","That a window."]],
+["m","___ apple",["an","a"],null,"a"],["m","___ pencil",["a","an"],null,"a"],["m","What is this? 🔑",["It is a key.","It is key.","It a key."],null,"a"],
+["l","pencil",["✏️","🖊️","📕"]],["l","door",["🚪","🪟","🔑"]],
+["r","This is my bag. It is blue. In my bag I have a book, a pen and an apple.",[["What colour is the bag?",["blue","red","green"]],["What is in the bag?",["a book, a pen and an apple","a phone and a key","a chair"]]]],
+["s","This is my pencil.","Мынау — менің қарындашым."],["s","That is a window.","Анау — терезе."],["t","Аудар: «кілт»",["key"],null,"v"],["o","This is an apple","Мынау — алма"]],
+H:[["m","___ egg",["an","a"],null,"a"],["m","___ chair",["a","an"],null,"a"],["t","Аудар: «есік»",["door"],null,"v"],["l","phone",["📱","🔑","🎒"]],["o","That is my bag","Анау — менің сөмкем"],["f","Затты ата: This is a … (мысалы, pen)","^this is (a|an) \\S+$","This is a pen."]]},
+
+{en:"One, two, many",kk:"Көпше түр, these / those",tag:"pl",
+w:"boy|ұл бала|👦;girl|қыз бала|👧;man|ер адам|👨;woman|әйел|👩;child|бала|🧒;children|балалар|👫;cat|мысық|🐱;dog|ит|🐶;box|қорап|📦;ball|доп|⚽",
+rule:RULES.pl+" "+RULES.this,ex:[["These are books.","Мыналар — кітаптар."],["Those are cats.","Аналар — мысықтар."],["one child — two children","бір бала — екі бала"]],
+L:[["m","one cat → two ___",["cats","cat","cates"]],["m","one box → two ___",["boxes","boxs","box"]],["m","one child → three ___",["children","childs","childrens"]],
+["m","Мыналар — доптар (жақын).",["These are balls.","Those are balls.","This are balls."],null,"this"],["m","Аналар — иттер (алыста).",["Those are dogs.","These are dogs.","That are dogs."],null,"this"],
+["l","children",["👫","🧒","👨"]],
+["r","These are my pets. I have two cats and one dog. The cats are white. The dog is black.",[["How many cats are there?",["two","one","three"]],["What colour is the dog?",["black","white","brown"]]]],
+["s","These are my books.","Мыналар — менің кітаптарым."],["s","Those are big boxes.","Аналар — үлкен қораптар."],["t","Көпше түрін жаз: pen → ___",["pens"]],["t","Көпше түрін жаз: man → ___",["men"]]],
+H:[["m","one woman → two ___",["women","womans","woman"]],["t","Көпше түрін жаз: bag → ___",["bags"]],["t","Көпше түрін жаз: box → ___",["boxes"]],["m","These ___ my pencils.",["are","is","am"],null,"be"],["l","dog",["🐶","🐱","⚽"]],["o","Those are big balls","Аналар — үлкен доптар"]]},
+
+{en:"About me",kk:"Өзім туралы, сұрақ сөздер",tag:"q",
+w:"country|ел|🌍;city|қала|🏙️;school|мектеп|🏫;address|мекенжай|🏠;phone number|телефон нөмірі|☎️;email|электрондық пошта|📧;age|жас|🎂;language|тіл|🗣️;from|-нан, -нен|📍",
+rule:RULES.q+" Where are you from? — I am from Kazakhstan.",ex:[["Where are you from?","Сен қайдансың?"],["I am from Kazakhstan.","Мен Қазақстаннанмын."],["Who is she? — She is my teacher.","Ол кім? — Ол — менің мұғалімім."]],
+L:[["m","___ are you from? — I am from Shymkent.",["Where","What","Who"]],["m","___ is your name? — Aru.",["What","Where","How old"]],["m","___ is he? — He is my brother.",["Who","What","Where"]],
+["m","___ are you? — I am nine.",["How old","What","Who"]],["m","How are you?",["I'm fine, thank you.","I'm nine.","I'm from Almaty."]],
+["l","I am from Kazakhstan.",["Kazakhstan","England","America"],"Қайдан екен?"],
+["r","Name: Ali. Age: 9. Country: Kazakhstan. City: Shymkent. Languages: Kazakh and English.",[["How old is Ali?",["nine","ten","eight"]],["What is his city?",["Shymkent","Almaty","Astana"]]]],
+["s","I am from Kazakhstan.","Мен Қазақстаннанмын."],["s","Where are you from?","Сен қайдансың?"],["f","Анкета. Атың мен жасыңды жаз: My name is … I am …","^my name is \\S+ i am \\S+","My name is Aru. I am eight."]],
+H:[["m","___ is your teacher? — Mrs Saule.",["Who","Where","What"]],["m","___ is your school? — In Shymkent.",["Where","Who","How old"]],["t","Аудар: «қала»",["city"],null,"v"],["o","Where are you from","Сен қайдансың"],["l","How old are you?",["How old are you?","How are you?","Who are you?"],"Қай сұрақ айтылды?"],["f","Сұраққа жауап бер: Where are you from?","^(i am|i'm) from \\S+","I am from Kazakhstan."]]},
+
+{en:"My home",kk:"Үй, there is / there are",tag:"there",
+w:"house|үй|🏠;room|бөлме|🖼️;kitchen|ас үй|🍳;bed|төсек|🛏️;sofa|диван|🛋️;lamp|шам|💡;fridge|тоңазытқыш|🧊;bathroom|жуынатын бөлме|🛁;garden|бақ|🌳",
+rule:RULES.there,ex:[["There is a lamp.","Шам бар."],["There are two chairs.","Екі орындық бар."],["Is there a TV? — Yes, there is.","Теледидар бар ма? — Иә, бар."]],
+L:[["m","___ a sofa in the room.",["There is","There are","It are"]],["m","___ three chairs in the kitchen.",["There are","There is","They is"]],["m","Is there a fridge? — Yes, ___.",["there is","it is","there are"]],
+["l","kitchen",["🍳","🛁","🌳"]],["l","lamp",["💡","🛏️","🧊"]],
+["r","My house is small. There are three rooms. There is a big kitchen. There is a garden too. There are red flowers in the garden.",[["How many rooms are there?",["three","two","one"]],["What is in the garden?",["red flowers","a fridge","a sofa"]]]],
+["s","There is a bed in my room.","Менің бөлмемде төсек бар."],["s","There are two lamps.","Екі шам бар."],["o","There is a cat in the garden","Бақта мысық бар"],["t","Аудар: «ас үй»",["kitchen"],null,"v"]],
+H:[["m","___ two windows.",["There are","There is"]],["m","___ a lamp.",["There is","There are"]],["t","Толтыр: There ___ four chairs.",["are"]],["l","sofa",["🛋️","🛏️","💡"]],["o","There are two beds in my room","Менің бөлмемде екі төсек бар"],["f","Бөлмең туралы жаз: There is a … in my room.","^there (is|are) .+","There is a bed in my room."]]},
+
+{en:"Where is it?",kk:"in / on / under / at",tag:"prep",
+w:"in|ішінде|📥;on|үстінде|🔝;under|астында|⬇️;at|-да, -де (уақыт)|⏰;clock|сағат|🕰️;cup|кесе|☕;floor|еден|🟫;wall|қабырға|🧱",
+rule:RULES.prep,ex:[["The cat is in the box.","Мысық қораптың ішінде."],["The apple is on the table.","Алма үстелдің үстінде."],["I get up at 7 o'clock.","Мен сағат 7-де тұрамын."]],
+L:[["m","The cat is ___ the box. (ішінде)",["in","on","at"]],["m","The apple is ___ the table. (үстінде)",["on","in","at"]],["m","I get up ___ 7 o'clock.",["at","in","on"]],["m","The ball is ___ the bed. (астында)",["under","on","in"]],
+["l","on the table",["үстелдің үстінде","үстелдің астында","қораптың ішінде"],"Не айтылды?"],
+["r","Where is my phone? It is not in my bag. It is not on the table. Oh! It is under the sofa!",[["Where is the phone?",["under the sofa","in the bag","on the table"]]]],
+["s","The book is on the table.","Кітап үстелдің үстінде."],["s","I go to bed at nine o'clock.","Мен сағат тоғызда ұйықтаймын."],["o","The cat is in the box","Мысық қораптың ішінде"],["t","Толтыр: My bag is ___ the chair. (үстінде)",["on"]]],
+H:[["m","The pen is ___ the bag. (ішінде)",["in","on","at"]],["m","School starts ___ 8 o'clock.",["at","in","on"]],["t","Толтыр: The dog is ___ the table. (астында)",["under"]],["l","under",["астында","үстінде","ішінде"],"Не айтылды?"],["o","The ball is under the chair","Доп орындықтың астында"],["f","Жаз: I have lunch at … o'clock","^i have lunch at \\S+( o'?clock)?$","I have lunch at one o'clock."]]},
+
+{en:"Food and drinks",kk:"Тағам, I like / I don't like",tag:"like",
+w:"water|су|💧;milk|сүт|🥛;tea|шай|🍵;coffee|кофе|☕;bread|нан|🍞;rice|күріш|🍚;chicken|тауық еті|🍗;egg|жұмыртқа|🥚;cheese|ірімшік|🧀;banana|банан|🍌",
+rule:RULES.like,ex:[["I like milk.","Маған сүт ұнайды."],["I don't like coffee.","Маған кофе ұнамайды."],["Do you like rice? — Yes, I do.","Саған күріш ұнай ма? — Иә."]],
+L:[["m","I ___ milk. 😋",["like","likes","am like"]],["m","I ___ coffee. 🤢",["don't like","not like","doesn't like"]],["m","Do you like apples? — Yes, ___.",["I do","I am","I like"]],["m","Do you like rice? — No, ___.",["I don't","I not","I'm not"]],
+["l","cheese",["🧀","🍞","🥚"]],["l","bread",["🍞","🍚","🍗"]],
+["r","I like bread and cheese. I don't like eggs. My sister likes milk. She doesn't like tea.",[["Не ұнамайды? (I don't like …)",["eggs","bread","cheese"]],["What does the sister like?",["milk","tea","eggs"]]]],
+["s","I like apples and bananas.","Маған алма мен банан ұнайды."],["s","Do you like chicken?","Саған тауық еті ұнай ма?"],["o","I do not like coffee","Маған кофе ұнамайды"],["t","Аудар: «су»",["water"],null,"v"]],
+H:[["m","Do you like tea? — No, ___.",["I don't","I not","I'm not"]],["t","Аудар: «жұмыртқа»",["egg"],null,"v"],["t","Аудар: «сүт»",["milk"],null,"v"],["l","rice",["🍚","🍞","🥛"]],["o","Do you like bananas","Саған банан ұнай ма"],["f","Не ұнайды? I like …","^i like .+","I like apples."]]},
+
+{en:"My day",kk:"Күн тәртібі, Present Simple",tag:"ps",
+w:"get up|ұйқыдан тұру|⏰;go to school|мектепке бару|🏫;have breakfast|таңғы ас ішу|🥣;have lunch|түскі ас ішу|🍱;play|ойнау|⚽;read|оқу|📖;watch TV|теледидар көру|📺;brush my teeth|тіс жуу|🪥;do homework|үй жұмысын орындау|📝;sleep|ұйықтау|😴",
+rule:RULES.ps,ex:[["I get up at 7 o'clock.","Мен сағат 7-де тұрамын."],["We play football.","Біз футбол ойнаймыз."],["I don't watch TV.","Мен теледидар көрмеймін."]],
+L:[["m","I ___ to school every day.",["go","goes","going"]],["m","We ___ football.",["play","plays","playing"]],["m","They ___ TV in the evening.",["watch","watches","watching"]],["m","I ___ like milk.",["don't","doesn't","not"]],
+["l","brush my teeth",["🪥","📺","😴"]],["l","do homework",["📝","⚽","🥣"]],
+["r","I get up at seven o'clock. I have breakfast. I go to school at eight. In the evening I do my homework and I read. I go to bed at nine.",[["When does the child get up?",["at seven","at eight","at nine"]],["What does the child do in the evening?",["homework and reading","football","sleeps all evening"]]]],
+["s","I get up at seven o'clock.","Мен сағат жетіде тұрамын."],["s","I go to school every day.","Мен күнде мектепке барамын."],["o","We have lunch at one o'clock","Біз сағат бірде түскі ас ішеміз"],["t","Аудар: «ойнау»",["play"],null,"v"]],
+H:[["m","You ___ books.",["read","reads","reading"]],["m","They ___ to bed at 9.",["go","goes","going"]],["t","Толтыр: I ___ (ұйықтаймын) at night.",["sleep"]],["l","have breakfast",["🥣","🍱","📖"]],["o","I brush my teeth every day","Мен күнде тісімді жуамын"],["f","Күн тәртібің: I get up at …","^i get up at .+","I get up at seven o'clock."]]},
+
+{en:"She plays",kk:"He / she / it + -s",tag:"ps3",
+w:"goes|барады|🚶;plays|ойнайды|🎮;likes|ұнатады|❤️;has|бар (оның)|🎁;reads|оқиды|📖;watches|көреді|📺;drinks|ішеді|🥤;eats|жейді|🍴;sleeps|ұйықтайды|😴;works|жұмыс істейді|💼",
+rule:RULES.ps3,ex:[["She plays football.","Ол футбол ойнайды."],["He goes to school.","Ол мектепке барады."],["She doesn't like tea.","Оған шай ұнамайды."]],
+L:[["m","She ___ football.",["plays","play","playing"]],["m","He ___ to school.",["goes","go","gos"]],["m","My cat ___ milk.",["likes","like","liking"]],["m","Dad ___ a red car.",["has","have","haves"]],
+["m","She ___ like tea.",["doesn't","don't","not"]],["m","He doesn't ___ TV.",["watch","watches","watching"]],
+["l","She reads books.",["Ол кітап оқиды.","Ол теледидар көреді.","Ол доп ойнайды."],"Не айтылды?"],
+["r","My brother Arman is ten. He gets up at seven. He likes football. He plays with his friends after school. He doesn't like milk.",[["What does Arman like?",["football","milk","tea"]],["Does he like milk?",["No, he doesn't.","Yes, he does."]]]],
+["s","My mother works in a hospital.","Менің анам ауруханада жұмыс істейді."],["s","He goes to school at eight.","Ол мектепке сағат сегізде барады."],["t","Толтыр: She ___ (watch) TV.",["watches"]],["t","Толтыр: He ___ (have) a dog.",["has"]]],
+H:[["m","It ___ a lot.",["sleeps","sleep","sleeping"]],["t","Толтыр: My sister ___ (read) books.",["reads"]],["t","Толтыр: Dad ___ (go) to work.",["goes"]],["m","She ___ have a cat.",["doesn't","don't","isn't"]],["l","He has a dog.",["Оның иті бар.","Менің итім бар.","Оның мысығы бар."],"Не айтылды?"],["f","Досың туралы жаз: My friend likes …","^my friend likes .+","My friend likes football."]]},
+
+{en:"Do you…?",kk:"Do / Does сұрақтары",tag:"doq",
+w:"what|не|❓;where|қайда|📍;when|қашан|📅;who|кім|🧑;how|қалай|🤔;how many|неше|🔢;how old|неше жаста|🎂;live|тұру, өмір сүру|🏡",
+rule:RULES.doq,ex:[["Do you like cats? — Yes, I do.","Саған мысық ұнай ма? — Иә."],["Does she play? — No, she doesn't.","Ол ойнай ма? — Жоқ."],["Where do you live?","Сен қайда тұрасың?"]],
+L:[["m","___ you like pizza?",["Do","Does","Are"]],["m","___ she play the piano?",["Does","Do","Is"]],["m","Does he like cats? — Yes, he ___.",["does","do","is"]],["m","Do they go to school? — No, they ___.",["don't","doesn't","aren't"]],
+["m","Does she ___ milk?",["drink","drinks","drinking"]],["m","___ do you live? — In Shymkent.",["Where","When","Who"],null,"q"],
+["l","Where do you live?",["Where do you live?","When do you play?","Who do you like?"],"Қай сұрақ айтылды?"],
+["r","A: Do you have a pet? B: Yes, I do. I have a dog. A: Does it like balls? B: Yes, it does!",[["B-ның үй жануары бар ма?",["Иә, иті бар","Жоқ","Иә, мысығы бар"]],["What does the dog like?",["balls","milk","cats"]]]],
+["s","Do you like ice cream?","Саған балмұздақ ұнай ма?"],["s","Does she like dogs? Yes, she does.","Оған ит ұнай ма? Иә."],["o","Does your brother play football","Ағаң футбол ойнай ма"],["t","Жауап жаз: Do you like apples? — Yes, I ___.",["do"]]],
+H:[["m","___ your mum work?",["Does","Do","Is"]],["m","Do you swim? — No, I ___.",["don't","doesn't","not"]],["t","Жауап жаз: Does she read? — Yes, she ___.",["does"]],["o","Do you have a cat","Сенің мысығың бар ма"],["l","when",["қашан","қайда","кім"],"Не айтылды?"],["f","Досыңа сұрақ жаз: Do you like …?","^do you like .+","Do you like cats?"]]},
+
+{en:"My town",kk:"Қаладағы орындар",tag:"place",
+w:"shop|дүкен|🏪;supermarket|супермаркет|🛒;bank|банк|🏦;hospital|аурухана|🏥;park|саябақ|🏞️;restaurant|мейрамхана|🍽️;library|кітапхана|📚;street|көше|🛣️;bus|автобус|🚌",
+rule:RULES.place+" There is a library in my town — Менің қаламда кітапхана бар.",ex:[["Where is the park?","Саябақ қайда?"],["It is near the school.","Ол мектептің жанында."],["The shop is next to the bank.","Дүкен банктің қасында."]],
+L:[["m","Кітапты оқуға қайдан аламыз?",["library","hospital","bank"],"library — кітапхана.","v"],["m","Ауырып қалсаң қайда барасың?",["hospital","park","shop"],"hospital — аурухана.","v"],
+["m","___ is the park? — It is near my house.",["Where","Who","What"],null,"q"],["m","There ___ a big supermarket in my town.",["is","are"],null,"there"],
+["l","hospital",["🏥","🏦","🏪"]],["l","park",["🏞️","🛣️","🚌"]],
+["r","I live in Shymkent. There is a big park near my house. My school is next to the library. My mum works in a bank.",[["What is near the house?",["a big park","a bank","a hospital"]],["Where does mum work?",["in a bank","in a school","in a library"]]]],
+["s","Where is the library?","Кітапхана қайда?"],["s","There is a park near my school.","Менің мектебімнің жанында саябақ бар."],["o","The shop is next to the bank","Дүкен банктің қасында"],["t","Аудар: «дүкен»",["shop"],null,"v"]],
+H:[["m","We eat in a ___.",["restaurant","library","bank"],"restaurant — мейрамхана.","v"],["t","Аудар: «саябақ»",["park"],null,"v"],["t","Аудар: «автобус»",["bus"],null,"v"],["l","supermarket",["🛒","🏦","📚"]],["o","Where is the hospital","Аурухана қайда"],["f","Қалаң туралы: There is a … in my town.","^there is an? .+ in my (town|city)$","There is a park in my town."]]},
+
+{en:"Jobs",kk:"Мамандықтар, possessive 's",tag:"poss",
+w:"teacher|мұғалім|👩‍🏫;doctor|дәрігер|🧑‍⚕️;student|оқушы|🧑‍🎓;driver|жүргізуші|🚗;nurse|медбике|💉;cook|аспаз|🧑‍🍳;worker|жұмысшы|👷;police officer|полицей|👮;farmer|фермер|🧑‍🌾",
+rule:RULES.poss,ex:[["Sarah's book","Сараның кітабы"],["my mum's job","анамның жұмысы"],["My father is a driver.","Менің әкем — жүргізуші."]],
+L:[["m","Сараның кітабы",["Sarah's book","Sarah book","book Sarah's"]],["m","Әкемнің көлігі",["my father's car","my father car","car my father's"]],
+["m","He works in a hospital. He is a ___.",["doctor","driver","cook"],"Ауруханада дәрігер жұмыс істейді: doctor.","v"],["m","She cooks in a restaurant. She is a ___.",["cook","nurse","farmer"],"cook — аспаз.","v"],["m","My mother is ___ teacher.",["a","an","—"],"Мамандық алдында a/an керек: a teacher.","a"],
+["l","driver",["🚗","👷","🧑‍🌾"]],["l","police officer",["👮","🧑‍🍳","🧑‍🎓"]],
+["r","My name is Asel. My father is a driver. My mother is a nurse. My brother's name is Timur. Timur is a student.",[["What is Asel's mother's job?",["nurse","driver","student"]],["Who is Timur?",["Asel's brother","Asel's father","a driver"]]]],
+["s","My father is a doctor.","Менің әкем — дәрігер."],["s","This is my sister's bag.","Бұл — әпкемнің сөмкесі."],["o","This is Tom's pen","Бұл — Томның қаламы"],["t","Аудар: «мұғалім»",["teacher"],null,"v"]],
+H:[["m","Әженің үйі",["grandmother's house","grandmother house","house grandmother's"]],["t","Аудар: «дәрігер»",["doctor"],null,"v"],["m","He drives a bus. He is a ___.",["driver","farmer","nurse"],"drive — жүргізу, driver — жүргізуші.","v"],["l","farmer",["🧑‍🌾","👮","👷"]],["o","My friend's dog is big","Досымның иті үлкен"],["f","Ата-анаңның жұмысы: My mother / father is a …","^my (mother|father|mum|dad|mom) is an? .+","My mother is a teacher."]]},
+
+{en:"I can!",kk:"Can / can't",tag:"can",
+w:"swim|жүзу|🏊;run|жүгіру|🏃;jump|секіру|🦘;sing|ән айту|🎤;dance|билеу|💃;draw|сурет салу|🎨;ride a bike|велосипед тебу|🚲;play football|футбол ойнау|⚽;fly|ұшу|🦅",
+rule:RULES.can,ex:[["I can swim.","Мен жүзе аламын."],["A cat can't fly.","Мысық ұша алмайды."],["Can you dance? — Yes, I can.","Сен билей аласың ба? — Иә."]],
+L:[["m","Fish can ___.",["swim","swims","swimming"]],["m","She can ___.",["sing","sings","to sing"]],["m","Can you ride a bike? — Yes, I ___.",["can","do","am"]],["m","A cat can't ___.",["fly","swim","run"],"Мысық ұша алмайды: A cat can't fly.","v"],["m","Can he draw? — No, he ___.",["can't","doesn't","isn't"]],
+["l","dance",["💃","🎤","🎨"]],["l","ride a bike",["🚲","🏃","🏊"]],
+["r","My name is Bota. I can dance and sing. I can't swim. My brother can play football. He can run fast!",[["What can't Bota do?",["swim","dance","sing"]],["What can her brother do?",["play football and run fast","swim","sing"]]]],
+["s","I can ride a bike.","Мен велосипед тебе аламын."],["s","Can you swim?","Сен жүзе аласың ба?"],["o","Birds can fly","Құстар ұша алады"],["t","Толтыр: I ___ fly. (алмаймын)",["can't","cannot","can not"]]],
+H:[["m","He ___ swim.",["can","cans","can to"]],["m","Can she dance? — Yes, she ___.",["can","does","is"]],["t","Аудар: «билеу»",["dance"],null,"v"],["l","jump",["🦘","🏃","🎤"]],["o","I can draw a cat","Мен мысықтың суретін сала аламын"],["f","Не істей аласың? I can …","^i can\\S* .+","I can swim."]]},
+
+{en:"Clothes and big numbers",kk:"Киім, сандар 30–100",tag:"num",
+w:"T-shirt|футболка|👕;shirt|жейде|👔;dress|көйлек|👗;jeans|джинсы|👖;shoes|аяқ киім|👟;hat|бас киім|🧢;jacket|күртеше|🧥;socks|шұлық|🧦;thirty|отыз|30;forty|қырық|40;fifty|елу|50;sixty|алпыс|60;seventy|жетпіс|70;eighty|сексен|80;ninety|тоқсан|90;one hundred|жүз|100",
+rule:"Ондықтар -ty-мен бітеді: thirty (30), forty (40, u әрпі жоқ!), fifty (50)… 100 — one hundred. Киім туралы: My hat is red. Jeans, shoes, socks — әрқашан көпше: My shoes are black.",ex:[["forty — 40","қырық"],["My hat is red.","Менің бас киімім қызыл."],["My shoes are new.","Менің аяқ киімім жаңа."]],
+L:[["m","forty = ?",["40","14","4"]],["l","fifty",["50","15","5"]],["l","eighty",["80","18","8"]],["m","30 + 20 = ?",["fifty","fifteen","forty"]],["t","Сөзбен жаз: 70",["seventy"]],
+["m","My shoes ___ black.",["are","is","am"],"shoes — көпше, сондықтан are.","be"],["m","Дұрысын тап:",["a blue T-shirt","a T-shirt blue","blue a T-shirt"],null,"adj"],
+["r","Today I have a yellow T-shirt, blue jeans and white shoes. My hat is red. My jacket is green.",[["What colour are the shoes?",["white","blue","red"]],["What is red?",["the hat","the jacket","the jeans"]]]],
+["s","I have a red dress.","Менің қызыл көйлегім бар."],["s","Twenty, thirty, forty, fifty.","Жиырма, отыз, қырық, елу."],["o","My new shoes are white","Менің жаңа аяқ киімім ақ"]],
+H:[["t","Сөзбен жаз: 40",["forty"]],["l","ninety",["90","19","9"]],["m","100 = ?",["one hundred","ten","one thousand"]],["t","Аудар: «шұлық»",["socks"],null,"v"],["m","My jeans ___ new.",["are","is","am"],"jeans — көпше, сондықтан are.","be"],["f","Киіміңді жаз: I have a …","^i have .+","I have a blue dress."]]},
+
+{en:"Yesterday and today",kk:"Уақыт, өткен шақ, қысқа хат",tag:"past",
+w:"today|бүгін|📆;tomorrow|ертең|➡️;yesterday|кеше|⬅️;morning|таң, таңертең|🌅;afternoon|түстен кейін|🌤️;evening|кеш, кешке|🌆;night|түн|🌙;every day|күнде|🔁;once a week|аптасына бір рет|1️⃣",
+rule:RULES.time+" "+RULES.past,ex:[["I go to school every day.","Мен күнде мектепке барамын."],["Yesterday I went to the park.","Кеше мен саябаққа бардым."],["It was fun!","Қызық болды!"]],
+L:[["m","Yesterday I ___ to the park.",["went","go","goes"]],["m","Yesterday I ___ an apple.",["ate","eat","eats"]],["m","I ___ happy yesterday.",["was","am","were"]],["m","I go to school ___.",["every day","yesterday"],null,"time"],["m","go → (кеше)",["went","goed","goes"]],
+["l","yesterday",["кеше","бүгін","ертең"],"Не айтылды?"],["l","in the evening",["кешке","таңертең","түнде"],"Не айтылды?"],
+["r","Hi Dana! Yesterday I went to the park with my mum. We had ice cream. It was fun! See you tomorrow. Aru",[["Where did Aru go?",["to the park","to school","to the bank"]],["What did they have?",["ice cream","tea","rice"]],["When will they meet?",["tomorrow","today","yesterday"]]]],
+["s","Yesterday I went to the park.","Кеше мен саябаққа бардым."],["s","See you tomorrow!","Ертең кездескенше!"],["t","have → (кеше)",["had"]],["f","Досыңа қысқа хат жаз: Hi …! I … . Bye!","^(hi|hello|dear) \\S+ .{8,}","Hi Dana! I went to the park. Bye!"]],
+H:[["m","They ___ at home yesterday.",["were","was","are"]],["t","see → (кеше)",["saw"]],["t","do → (кеше)",["did"]],["m","I read books ___ a week.",["once","every","yesterday"],null,"time"],["l","tomorrow",["ертең","кеше","бүгін"],"Не айтылды?"],["f","Кеше не істедің? Yesterday I …","^yesterday i .+","Yesterday I played with my friend."]]}
+];
+
+/* ---------- жаттығуларды құрастыру ---------- */
+const ALL={};
+const pw=s=>s.split(";").map(x=>{const[a,b,c]=x.split("|");return{en:a,kk:b,p:c||a}});
+function mk(a,d,id,pre){
+  const t=a[0];
+  if(t==="m")return[{id,t:"mc",q:a[1],o:a[2],why:a[3],tag:a[4]||d.tag,sk:(a[4]==="v")?"v":"g"}];
+  if(t==="l")return[{id,t:"mc",say:a[1],o:a[2],q:a[3]||"Тыңда да, дұрысын таңда",why:a[1]+" — тағы бір рет тыңдап көр.",tag:"lis",sk:"l"}];
+  if(t==="t")return[{id,t:"type",q:a[1],ans:a[2],why:a[3],tag:a[4]||d.tag,sk:"w"}];
+  if(t==="o")return[{id,t:"order",s:a[1],kk:a[2],tag:d.tag,sk:"w"}];
+  if(t==="s")return[{id,t:"speak",s:a[1],kk:a[2],tag:"v",sk:"s"}];
+  if(t==="f")return[{id,t:"free",q:a[1],re:a[2],sample:a[3],tag:"write",sk:"w"}];
+  if(t==="r")return a[2].map((x,j)=>({id:id+"-"+j,t:"mc",p:a[1],q:x[0],o:x[1],tag:"read",sk:"r"}));
+  return[];
+}
+DAYS.forEach((d,i)=>{
+  const n=i+1;d.n=n;const W=pw(d.w);d.W=W;const L=[];
+  W.forEach((w,k)=>L.push({id:n+"c"+k,t:"card",w,sk:"v"}));
+  L.push({id:n+"mt",t:"match",pairs:W.slice(0,4).map(w=>[w.en,w.p]),tag:"v",sk:"v"});
+  W.slice(0,7).forEach((w,k)=>{
+    const a=W[(k+1)%W.length],b=W[(k+2)%W.length],why=w.en+" — "+w.kk,id=n+"v"+k;
+    if(k%3===0)L.push({id,t:"mc",say:w.en,q:"Тыңда. Қайсысы?",o:[w.p,a.p,b.p],why,tag:"v",sk:"l"});
+    else if(k%3===1)L.push({id,t:"mc",q:"«"+w.en+"» деген не?",o:[w.kk,a.kk,b.kk],why,tag:"v",sk:"v",qen:w.en});
+    else L.push({id,t:"mc",q:"«"+w.kk+"» ағылшынша қалай?",o:[w.en,a.en,b.en],why,tag:"v",sk:"v"});
+  });
+  const sw=[...W].filter(w=>/^[a-z]+$/i.test(w.en)).sort((x,y)=>x.en.length-y.en.length)[1]||W[0];
+  L.push({id:n+"sp",t:"type",say:sw.en,q:"Тыңда да, естіген сөзіңді жаз",ans:[sw.en],why:sw.en+" — "+sw.kk,tag:"spell",sk:"w"});
+  L.push({id:n+"ru",t:"rule",sk:"g"});
+  const ord={g:0,v:0,l:1,r:2,s:3,w:4};
+  let own=[];d.L.forEach((a,k)=>own.push(...mk(a,d,n+"l"+k)));
+  own.sort((x,y)=>ord[x.sk]-ord[y.sk]);
+  d.lesson=[...L,...own];
+  d.hw=[];d.H.forEach((a,k)=>d.hw.push(...mk(a,d,n+"h"+k)));
+  [...d.lesson,...d.hw].forEach(x=>{x.day=n;ALL[x.id]=x});
+});
+const graded=x=>!["card","rule"].includes(x.t);
+
+/* ---------- сақтау ---------- */
+const KEY="a1kz-progress";
+const blank=()=>({done:{},hw:{},mist:{},sk:{},name:"",test:null,t:0});
+let S;try{S=Object.assign(blank(),JSON.parse(localStorage.getItem(KEY)||"{}"))}catch(e){S=blank()}
+let dbRef=null,dbReady=false,dbT=0;
+function save(){S.t=Date.now();try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}
+  if(dbRef&&dbReady){clearTimeout(dbT);dbT=setTimeout(()=>dbRef.set({st:JSON.parse(JSON.stringify(S))}).catch(()=>{}),800)}}
+
+/* ---------- дыбыс: тыңдау және айту ---------- */
+const C=window.claude;let TTS=null,DIC=null;
+function webSay(t){try{const u=new SpeechSynthesisUtterance(t);u.lang="en-US";u.rate=.8;const v=speechSynthesis.getVoices().find(v=>/^en(-|_)(US|GB)/i.test(v.lang));if(v)u.voice=v;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}}
+function say(t){if(!t)return;if(TTS){TTS.speak(t,{language:"en",rate:.8}).catch(e=>{if(!e||e.code!=="viewer_stopped")webSay(t)})}else webSay(t)}
+let heard="",part="",listening=false,onHeard=null;
+if(C&&C.use){
+  C.use("tts").then(x=>{TTS=x}).catch(()=>{});
+  C.use("dictation").then(d=>{DIC=d;if(!d)return;
+    d.onFinal(({text})=>{heard+=" "+text;part="";onHeard&&onHeard(false)});
+    d.onPartial(({text})=>{part=text;onHeard&&onHeard(false)});
+    d.onState(({state})=>{if(state==="idle"&&listening){listening=false;onHeard&&onHeard(true)}});
+    if(Q&&Q.list[Q.i]&&Q.list[Q.i].t==="speak")show();
+  }).catch(()=>{});
+  (async()=>{try{const db=await C.use("db"),u=await C.use("user");if(!db||!u)return;const id=await u.id();
+    dbRef=db.doc("data/users/"+id+"/progress");const s=await dbRef.get();
+    if(s.exists){const d=s.data();if(d&&d.st&&(d.st.t||0)>(S.t||0)){S=Object.assign(blank(),JSON.parse(JSON.stringify(d.st)));try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}if(!Q)route()}}
+    dbReady=true}catch(e){}})();
+}
+const ICS='<svg viewBox="0 0 24 24"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>';
+const ICM='<svg viewBox="0 0 24 24"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11h-2z"/></svg>';
+const spk=(t,sm)=>`<button class="spk${sm?" sm":""}" data-say="${esc(t)}" aria-label="Тыңдау">${ICS}</button>`;
+
+/* ---------- көмекші ---------- */
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const NW=["zero","one","two","three","four","five","six","seven","eight","nine","ten","eleven","twelve","thirteen","fourteen","fifteen","sixteen","seventeen","eighteen","nineteen","twenty"];
+const norm=s=>String(s).toLowerCase().replace(/[’‘`]/g,"'").replace(/[^a-z0-9'а-яәғқңөұүһіё ]/g," ").replace(/\s+/g," ").trim();
+const normN=s=>norm(s).split(" ").map(w=>/^\d+$/.test(w)&&+w<=20?NW[+w]:w).join(" ");
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const isLat=s=>/[a-z]/i.test(s)&&!/[а-яә]/i.test(s);
+const isPic=s=>!/[a-zа-яә0-9]/i.test(s)||/^\d+$/.test(s)||/^[A-Z]$/.test(s);
+const today=()=>new Date().toLocaleDateString("ru-RU");
+const PRAISE=["Жарайсың!","Керемет!","Тамаша!","Дұрыс!","Мықты!","Өте жақсы!"];
+const right=it=>it.t==="mc"?it.o[0]:it.t==="type"?it.ans[0]:it.t==="order"||it.t==="speak"?it.s:it.t==="free"?it.sample:"сөз жұптары";
+const whyOf=it=>it.why||RULES[it.tag]||"";
+const stars=n=>"★".repeat(n)+"☆".repeat(3-n);
+function skAdd(sk,ok){const a=S.sk[sk]||[0,0];a[1]++;if(ok)a[0]++;S.sk[sk]=a}
+function mistAdd(it){const m=S.mist[it.id]||{n:0,tag:it.tag,sk:it.sk};m.n++;S.mist[it.id]=m}
+function mistFix(it){const m=S.mist[it.id];if(!m)return;m.n--;if(m.n<=0)delete S.mist[it.id]}
+
+const v=document.getElementById("v");
+let Q=null,timer=0;
+
+/* ---------- басты бет ---------- */
+function nextDay(){for(const d of DAYS)if(!S.done[d.n])return d.n;return DAYS.length}
+function home(){
+  const n=nextDay(),d=DAYS[n-1],hwDue=DAYS.find(x=>S.done[x.n]&&!S.hw[x.n]);
+  const nm=S.name?", "+esc(S.name):"";
+  const plan=PLAN.map(([k,m])=>`<div style="flex:${m};background:${SK[k][1]}">${m}′</div>`).join("");
+  const leg=PLAN.map(([k,m])=>`<span><i style="background:${SK[k][1]}"></i>${SK[k][0]} ${m} мин</span>`).join("");
+  const map=DAYS.map(x=>{const dn=S.done[x.n],h=S.hw[x.n];
+    return `<a class="st${dn?" done":""}${x.n===n?" now":""}" href="#day-${x.n}" style="text-decoration:none;color:inherit"><b>${x.n}</b><span class="en" style="font-size:18px">${esc(x.en)}</span><span>${esc(x.kk)}</span><em>${dn?`<span class="stars">${stars(dn.stars)}</span>`:"30 мин"}${h?` · ҮЖ ${h.ok}/${h.tot}`:""}</em></a>`}).join("");
+  v.innerHTML=`<div class="hero">
+  <div class="card tape"><p class="mut" style="margin:0">Сәлем${nm}! Бүгінгі сабақ:</p>
+   <h2 style="margin-top:4px"><span style="color:var(--tom)">${n}-күн.</span> <span class="en">${esc(d.en)}</span></h2>
+   <p style="margin:0">${esc(d.kk)}</p>
+   <div class="plan">${plan}</div><div class="legend">${leg}</div>
+   <div class="row" style="margin-top:18px"><a class="btn r" href="#day-${n}" style="text-decoration:none">Сабақты бастау</a>
+   ${hwDue?`<a class="btn b" href="#hw-${hwDue.n}" style="text-decoration:none">${hwDue.n}-күннің үй жұмысы</a>`:""}</div>
+   <p class="mut" style="font-size:14px;margin:14px 0 0">Әр сабақтан кейін үй жұмысы ашылады. Қате жіберген тапсырмалар «Қателер дәптеріне» түседі де, қайта қайталанады.</p>
+  </div>
+  <div><h3>20 күндік жол</h3><div class="map">${map}</div>
+   <p style="margin-top:16px"><a class="btn g" href="#test" style="text-decoration:none">Қорытынды тест (барлық тақырып)</a></p></div>
+  </div>`;
+}
+
+/* ---------- сессия ---------- */
+function start(mode,items,day,title){
+  Q={mode,day,title,list:items.map(x=>({...x})),i:0,ok:0,tot:0,log:[],wr:[],t0:Date.now()};
+  if(mode==="lesson"){let left=30*60;clearInterval(timer);timer=setInterval(()=>{left--;const el=document.getElementById("tm");if(el)el.textContent=(left<0?"+":"")+String(Math.floor(Math.abs(left)/60)).padStart(2,"0")+":"+String(Math.abs(left)%60).padStart(2,"0")},1000);Q.left=1}
+  show();
+}
+function head(it){
+  const lab=it.t==="card"?"v":it.t==="rule"?"g":it.sk,[nm,col]=SK[lab]||["",""];
+  const tl={lesson:"Сабақ",hw:"Үй жұмысы",review:"Қатемен жұмыс",test:"Қорытынды тест"}[Q.mode];
+  const pct=Math.round(Q.i/Q.list.length*100);
+  return `<div class="top"><h2>${tl}${Q.day?": "+Q.day+"-күн":""} <span class="en mut" style="font-size:.8em">${esc(Q.title||"")}</span></h2>
+  <span class="chip" style="background:${col}">${nm}</span>${Q.mode==="lesson"?'<span class="timer" id="tm">30:00</span>':""}<span class="mut">${Q.i+1} / ${Q.list.length}</span></div>
+  <div class="bar"><div style="width:${pct}%"></div></div>`;
+}
+const fbMode=()=>Q.mode==="lesson"||Q.mode==="review";
+function show(){
+  const it=Q.list[Q.i];if(!it)return finish();
+  let h="";
+  if(it.t==="card"){const w=it.w;h=`<div class="card tape" style="text-align:center"><div class="pic${isPic(w.p)&&!/^\d/.test(w.p)?"":" big"}">${esc(w.p)}</div>
+   <div class="en" style="font-size:52px;line-height:1.1;margin:8px 0">${esc(w.en)}</div><div class="kk">${esc(w.kk)}</div>
+   <div class="row" style="justify-content:center;margin-top:14px">${spk(w.en)}<span class="mut">Тыңда да, дауыстап 3 рет қайтала</span></div></div>
+   <div class="act"><button class="btn r" id="nx">Келесі сөз →</button></div>`}
+  else if(it.t==="rule"){const d=DAYS[it.day-1];h=`<div class="card tape"><h3>Ереже</h3><p style="font-size:19px">${esc(d.rule)}</p>
+   ${d.ex.map(e=>`<div class="ex">${spk(e[0].replace(/ — .*/,""),1)}<div><div class="en">${esc(e[0])}</div><div class="mut">${esc(e[1])}</div></div></div>`).join("")}</div>
+   <div class="act"><button class="btn r" id="nx">Түсіндім, жаттығуға →</button></div>`}
+  else if(it.t==="mc"){it._o=it._o||shuf(it.o);const pic=it._o.every(isPic);
+   h=`<div class="card">${it.p?`<div class="passage"><div class="row" style="justify-content:space-between;flex-wrap:nowrap;align-items:flex-start;gap:12px"><span class="en">${esc(it.p)}</span>${spk(it.p,1)}</div></div>`:""}
+   ${it.say?`<div class="row" style="margin-bottom:12px">${spk(it.say)}<span class="q" style="margin:0">${esc(it.q)}</span></div>`:`<div class="q">${fmtQ(it.q)}${it.qen?" "+spk(it.qen,1):""}</div>`}
+   <div class="opts">${it._o.map((o,k)=>`<button class="opt${pic?" pc":""}${isLat(o)?" en":""}" data-k="${k}">${esc(o)}</button>`).join("")}</div><div id="fb"></div></div>`}
+  else if(it.t==="type"||it.t==="free"){h=`<div class="card"><div class="row" style="margin-bottom:12px">${it.say?spk(it.say):""}<div class="q" style="margin:0">${fmtQ(it.q)}</div></div>
+   <input class="inp en" id="inp" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Осында жаз…">
+   <div id="fb"></div></div><div class="act"><button class="btn r" id="ck">Тексеру</button></div>`}
+  else if(it.t==="order"){it._w=it._w||shuf(it.s.split(" "));it._u=[];h=`<div class="card"><div class="q">Сөздерден сөйлем құра: <span class="mut">«${esc(it.kk)}»</span></div>
+   <div class="tiles" id="ans"></div><div class="tiles" id="pool" style="border-style:solid"></div><div id="fb"></div></div>
+   <div class="act"><button class="btn g" id="clr">Тазалау</button><button class="btn r" id="ck">Тексеру</button></div>`}
+  else if(it.t==="match"){it._l=it._l||shuf(it.pairs.map(p=>p[0]));it._r=it._r||shuf(it.pairs.map(p=>p[1]));it._err=0;it._got=[];
+   h=`<div class="card"><div class="q">Сөзді суретпен жұпта: алдымен сөзді, сосын суретті бас</div>
+   <div class="match"><div class="col">${it._l.map(x=>`<button class="opt en" data-l="${esc(x)}">${esc(x)}</button>`).join("")}</div>
+   <div class="col">${it._r.map(x=>`<button class="opt pc" data-r="${esc(x)}">${esc(x)}</button>`).join("")}</div></div><div id="fb"></div></div>`}
+  else if(it.t==="speak"){h=`<div class="card tape" style="text-align:center"><div class="q">Тыңда, сосын дауыстап айт</div>
+   <div class="en" style="font-size:40px;line-height:1.15">${esc(it.s)}</div><div class="kk">${esc(it.kk)}</div>
+   <div class="row" style="justify-content:center;margin-top:18px;gap:18px">${spk(it.s)}
+   ${DIC?`<button class="spk mic" id="mic" aria-label="Айту">${ICM}</button>`:""}</div>
+   <p class="mut" id="hd" style="min-height:28px">${DIC?"🎤 батырмасын бас та, сөйлемді айт":"Микрофон бұл жерде қолжетімсіз: тыңда, дауыстап қайтала, сосын «Айттым» бас."}</p><div id="fb"></div></div>
+   <div class="act"><button class="btn g" id="skip">Өткізу</button>${DIC?"":'<button class="btn r" id="did">Айттым ✓</button>'}</div>`}
+  v.innerHTML=head(it)+`<div class="stage">${h}</div>`;
+  bind(it);
+  const auto=it.t==="card"?it.w.en:(it.say||null);
+  if(auto)setTimeout(()=>say(auto),250);
+}
+function fmtQ(q){return esc(q).replace(/([A-Za-z][A-Za-z'’ ,.!?\-]*[A-Za-z.!?'])/g,m=>`<span class="en">${m}</span>`).replace(/___/g,'<b style="color:var(--tom)">___</b>')}
+function next(){Q.i++;show();window.scrollTo({top:0})}
+const $=id=>document.getElementById(id);
+
+function bind(it){
+  v.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>say(b.dataset.say));
+  if($("nx"))$("nx").onclick=next;
+  if(it.t==="mc"){v.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{
+    if(it._done)return;const g=it._o[+b.dataset.k],ok=g===it.o[0];
+    if(!fbMode()){it._done=1;b.classList.add("sel");return result(it,ok,g)}
+    it._done=1;v.querySelectorAll(".opt").forEach(x=>{const o=it._o[+x.dataset.k];if(o===it.o[0])x.classList.add("okk");else if(x===b)x.classList.add("no")});
+    if(!ok)b.classList.add("shake");result(it,ok,g)})}
+  if(it.t==="type"||it.t==="free"){const inp=$("inp");inp.focus();inp.onkeydown=e=>{if(e.key==="Enter")$("ck").click()};
+    it._try=0;$("ck").onclick=()=>{const g=inp.value;if(!g.trim())return;
+      const ok=it.t==="free"?new RegExp(it.re).test(norm(g)):it.ans.some(a=>norm(a)===norm(g));
+      if(ok||!fbMode()||it._try>=1){$("ck").disabled=true;inp.disabled=true;return result(it,ok,g)}
+      it._try++;inp.classList.add("shake");setTimeout(()=>inp.classList.remove("shake"),400);
+      const a=norm(it.t==="free"?it.sample:it.ans[0]);
+      $("fb").innerHTML=`<div class="fb no"><b>Тағы бір рет байқап көр!</b><div>${it.t==="free"?"Үлгі: <span class='en'>"+esc(it.sample)+"</span>":a.includes(" ")?esc(whyOf(it)):`Кеңес: <span class="en" style="font-size:22px">${esc(a[0])}${" _".repeat(a.length-1)}</span> (${a.length} әріп)`}</div></div>`}}
+  if(it.t==="order"){const draw=()=>{$("ans").innerHTML=it._u.map((k,j)=>`<button class="tile u" data-j="${j}">${esc(it._w[k])}</button>`).join("");
+      $("pool").innerHTML=it._w.map((w,k)=>it._u.includes(k)?"":`<button class="tile" data-k="${k}">${esc(w)}</button>`).join("");
+      $("ans").querySelectorAll("button").forEach(b=>b.onclick=()=>{if(it._done)return;it._u.splice(+b.dataset.j,1);draw()});
+      $("pool").querySelectorAll("button").forEach(b=>b.onclick=()=>{if(it._done)return;it._u.push(+b.dataset.k);draw()})};
+    draw();$("clr").onclick=()=>{if(!it._done){it._u=[];draw()}};
+    it._try=0;$("ck").onclick=()=>{if(it._done||it._u.length<it._w.length)return;const g=it._u.map(k=>it._w[k]).join(" "),ok=norm(g)===norm(it.s);
+      if(ok||!fbMode()||it._try>=1){it._done=1;$("ck").disabled=true;return result(it,ok,g)}
+      it._try++;$("ans").classList.add("shake");setTimeout(()=>$("ans")&&$("ans").classList.remove("shake"),400);
+      $("fb").innerHTML=`<div class="fb no"><b>Ретін тексеріп көр!</b><div>Бірінші сөз: <span class="en" style="font-size:22px">${esc(it.s.split(" ")[0])}</span>. ${esc(whyOf(it))}</div></div>`}}
+  if(it.t==="match"){let sel=null;
+    v.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{if(b.disabled)return;v.querySelectorAll("[data-l]").forEach(x=>x.classList.remove("sel"));b.classList.add("sel");sel=b;say(b.dataset.l)});
+    v.querySelectorAll("[data-r]").forEach(b=>b.onclick=()=>{if(!sel||b.disabled)return;const p=it.pairs.find(p=>p[0]===sel.dataset.l);
+      if(p[1]===b.dataset.r){[sel,b].forEach(x=>{x.classList.remove("sel");x.classList.add("okk");x.disabled=true});it._got.push(p[0]);sel=null;
+        if(it._got.length===it.pairs.length)result(it,it._err<=1,it._err+" қате")}
+      else{it._err++;b.classList.add("no","shake");setTimeout(()=>b.classList.remove("no","shake"),500)}})}
+  if(it.t==="speak"){it._try=0;
+    if($("skip"))$("skip").onclick=()=>next();
+    if($("did"))$("did").onclick=()=>{$("did").disabled=true;$("fb").innerHTML=`<div class="fb ok"><b>${PRAISE[Math.random()*6|0]}</b> Айтылымды күнде жаттықтыр.</div>`;nextBtn()};
+    if($("mic"))$("mic").onclick=()=>{if(it._done)return;const m=$("mic");
+      if(listening){DIC.stop().catch(()=>{});return}
+      heard="";part="";listening=true;m.classList.add("on");$("hd").textContent="Тыңдап тұрмын… сөйле!";
+      onHeard=fin=>{const el=$("hd");if(!el)return;const t=(heard+" "+part).trim();if(t)el.textContent="Естідім: «"+t+"»";
+        if(fin){m.classList.remove("on");evalSpeak(it)}};
+      DIC.start().catch(e=>{listening=false;m.classList.remove("on");$("hd").textContent=e&&e.code==="not_granted"?"Микрофонға рұқсат жоқ. «Өткізу» батырмасын бас.":"Микрофон қосылмады, тағы бас."});
+      clearTimeout(it._tm);it._tm=setTimeout(()=>{if(listening)DIC.stop().catch(()=>{})},7000)}}
+}
+function evalSpeak(it){
+  const tw=normN(it.s).split(" "),hw=normN(heard+" "+part).split(" ");
+  const hit=tw.filter(w=>hw.includes(w)).length/tw.length;
+  if(hit>=.7)return result(it,true,heard.trim());
+  it._try++;
+  if(it._try<2){const miss=tw.filter(w=>!hw.includes(w));$("fb").innerHTML=`<div class="fb no"><b>Жақсы талпыныс! Тағы бір рет.</b><div>Мына сөздерді анығырақ айт: <span class="en" style="font-size:22px">${esc(miss.join(", "))}</span>. Алдымен 🔊 тыңда.</div></div>`}
+  else result(it,false,heard.trim());
+}
+function nextBtn(){const a=document.createElement("div");a.className="act";a.innerHTML='<button class="btn r" id="go">Әрі қарай →</button>';v.querySelector(".stage").appendChild(a);$("go").onclick=next;$("go").focus()}
+
+function result(it,ok,given){
+  const first=!it._re;
+  if(Q.mode!=="review"&&first){Q.tot++;if(ok)Q.ok++;skAdd(it.sk,ok);if(!ok)mistAdd(it)}
+  if((Q.mode==="review"||it._re)&&ok)mistFix(it);
+  Q.log.push({it,given,ok});save();
+  if(!fbMode()){setTimeout(next,180);return}
+  if(!ok&&Q.mode==="lesson"&&first){Q.wr.push(it);Q.list.push({...it,_re:1,_o:null,_w:null,_l:null,_r:null,_done:0})}
+  const r=right(it);
+  $("fb").innerHTML=ok?`<div class="fb ok"><b>${PRAISE[Math.random()*6|0]}</b>${it._re?" Қатені түзеттің!":""}</div>`
+   :`<div class="fb no"><b>Абайла!</b><div>Дұрыс жауап: <span class="en" style="font-size:24px">${esc(r)}</span> ${isLat(r)?spk(r,1):""}</div><div style="margin-top:6px">${esc(whyOf(it))}</div>${first&&Q.mode==="lesson"?'<div class="mut" style="font-size:14px;margin-top:6px">Бұл тапсырма сабақтың соңында тағы келеді.</div>':""}</div>`;
+  $("fb").querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>say(b.dataset.say));
+  if(ok&&isLat(r)&&it.t!=="speak")say(r);
+  nextBtn();
+}
+
+function finish(){
+  clearInterval(timer);const m=Q.mode,n=Q.day,pct=Q.tot?Q.ok/Q.tot:1;
+  const wrong=Q.log.filter(x=>!x.ok&&!x.it._re);
+  const tags=[...new Set(wrong.map(x=>x.it.tag))];
+  const tagHtml=tags.length?`<h3 style="margin-top:18px">Қайталауға кеңес</h3><ul class="res">${tags.map(t=>`<li><b>${esc(TAGN[t]||t)}:</b> ${esc(RULES[t]||"")}</li>`).join("")}</ul>`:"";
+  if(m==="lesson"){const st=pct>=.9?3:pct>=.7?2:1;const prev=S.done[n];S.done[n]={ok:Q.ok,tot:Q.tot,stars:Math.max(st,prev?prev.stars:0),date:today(),min:Math.round((Date.now()-Q.t0)/60000)};save();
+    v.innerHTML=`<div class="stage"><div class="card tape" style="text-align:center"><h2>${n}-күн бітті!</h2><div class="stars" style="font-size:54px">${stars(st)}</div>
+    <p style="font-size:22px">Бірінші реттен дұрыс: <b>${Q.ok} / ${Q.tot}</b></p><p class="mut">Уақыт: ${S.done[n].min} мин</p>${tagHtml}
+    <div class="row" style="justify-content:center;margin-top:16px"><a class="btn b" href="#hw-${n}" style="text-decoration:none">Үй жұмысына көшу</a><a class="btn g" href="#home" style="text-decoration:none">Басты бет</a></div></div></div>`}
+  else if(m==="hw"||m==="test"){
+    const rows=Q.log.map(x=>{const it=x.it;return{q:it.p?it.p.slice(0,40)+"… "+it.q:(it.say?"🔊 "+it.say:"")+(it.q||it.s),g:x.given,r:right(it),ok:x.ok,why:whyOf(it),id:it.id}});
+    if(m==="hw")S.hw[n]={ok:Q.ok,tot:Q.tot,date:today(),items:rows};
+    else{const by={};Q.log.forEach(x=>{const a=by[x.it.sk]||[0,0];a[1]++;if(x.ok)a[0]++;by[x.it.sk]=a});S.test={ok:Q.ok,tot:Q.tot,by,date:today()}}
+    save();
+    const wr=Q.log.filter(x=>!x.ok).map(x=>x.it.id);
+    v.innerHTML=`<div class="stage"><div class="card tape"><h2>${m==="hw"?n+"-күннің үй жұмысы тексерілді":"Қорытынды тест нәтижесі"}</h2>
+    <p style="font-size:26px;margin:0"><b>${Q.ok} / ${Q.tot}</b> · ${Math.round(pct*100)}%</p>
+    ${m==="test"?skillBars(S.test.by):""}
+    <table style="margin-top:14px"><thead><tr><th>Тапсырма</th><th>Жауабы</th><th></th></tr></thead><tbody>
+    ${rows.map(r=>`<tr><td>${esc(r.q)}</td><td><span class="en" style="font-size:19px">${esc(r.g)}</span>${r.ok?"":`<div class="mut" style="font-size:14px">Дұрысы: <span class="en">${esc(r.r)}</span><br>${esc(r.why)}</div>`}</td><td class="${r.ok?"okc":"noc"}">${r.ok?"✓":"✗"}</td></tr>`).join("")}
+    </tbody></table>
+    <div class="row" style="margin-top:16px">${wr.length?`<button class="btn r" id="fix">Қателерді түзету (${wr.length})</button>`:"<b class='okc'>Қатесіз! Жарайсың!</b>"}<a class="btn g" href="#home" style="text-decoration:none">Басты бет</a></div></div></div>`;
+    if($("fix"))$("fix").onclick=()=>start("review",wr.map(id=>ALL[id]),null,"Үй жұмысының қателері")}
+  else{v.innerHTML=`<div class="stage"><div class="card tape" style="text-align:center"><h2>Қатемен жұмыс бітті!</h2><p style="font-size:22px">Дұрыс: <b>${Q.log.filter(x=>x.ok).length} / ${Q.log.length}</b></p>
+    <p class="mut">Дұрыс жауап берген тапсырмалар қателер дәптерінен өшеді.</p><div class="row" style="justify-content:center"><a class="btn b" href="#mistakes" style="text-decoration:none">Қателер дәптері</a><a class="btn g" href="#home" style="text-decoration:none">Басты бет</a></div></div></div>`}
+  Q=null;
+}
+function skillBars(by){return Object.keys(SK).filter(k=>by[k]&&by[k][1]).map(k=>{const[a,b]=by[k],p=Math.round(a/b*100);
+  return `<div class="skb"><span>${SK[k][0]}</span><div class="t"><div style="width:${p}%;background:${SK[k][1]}"></div></div><b>${p}%</b></div>`}).join("")||'<p class="mut">Әзірге дерек жоқ.</p>'}
+
+/* ---------- қателер дәптері ---------- */
+function mistakes(){
+  const ids=Object.keys(S.mist).filter(id=>ALL[id]),by={};
+  ids.forEach(id=>{const t=S.mist[id].tag;by[t]=(by[t]||0)+S.mist[id].n});
+  const tags=Object.entries(by).sort((a,b)=>b[1]-a[1]);
+  v.innerHTML=`<div class="top"><h2>Қателер дәптері</h2></div>
+  <div class="grid2"><div class="card tape"><h3>Түзетілмеген тапсырмалар: ${ids.length}</h3>
+  <p>Қате жіберілген әр тапсырма осында сақталады. Қатемен жұмыста дұрыс жауап берсең, ол дәптерден өшеді. Соңында сол тақырыпқа қосымша тапсырмалар да беріледі.</p>
+  ${ids.length?`<button class="btn r" id="go">Қатемен жұмысты бастау</button>`:'<p class="okc">Дәптер бос! Жарайсың!</p>'}</div>
+  <div class="card"><h3>Қай тақырып қиын?</h3>${tags.length?tags.map(([t,c])=>`<details style="margin:8px 0"><summary>${esc(TAGN[t]||t)} <span class="noc">· ${c}</span></summary><p style="margin:6px 0 0">${esc(RULES[t]||"")}</p></details>`).join(""):'<p class="mut">Әзірге қате жоқ.</p>'}</div></div>`;
+  if($("go"))$("go").onclick=()=>{
+    let list=shuf(ids).slice(0,12).map(id=>ALL[id]);
+    const tg=new Set(list.map(x=>x.tag)),extra=shuf(Object.values(ALL).filter(x=>graded(x)&&tg.has(x.tag)&&!S.mist[x.id]&&x.t!=="match")).slice(0,Math.max(3,8-list.length));
+    start("review",[...list,...extra],null,"Қателер дәптері")}
+}
+
+/* ---------- кітапша ---------- */
+function book(){
+  const abc="ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
+  const vow=[["a","cat"],["e","pen"],["i","fish"],["o","dog"],["u","cup"]];
+  const irr=[["be","was / were","been"],["have","had","had"],["do","did","done"],["go","went","gone"],["come","came","come"],["see","saw","seen"],["eat","ate","eaten"],["take","took","taken"]];
+  const ph=[["Сәлемдесу",[["Hello! Good morning!","Сәлем! Қайырлы таң!"],["How are you? — I'm fine, thank you.","Қалайсың? — Жақсы, рақмет."],["Goodbye! See you tomorrow!","Сау бол! Ертең кездескенше!"]]],
+    ["Өзімді таныстыру",[["My name is Aru.","Менің атым Ару."],["I am eight years old.","Мен сегіз жастамын."],["I am from Kazakhstan. I live in Shymkent.","Мен Қазақстаннанмын. Шымкентте тұрамын."]]],
+    ["Ұнайды / ұнамайды",[["I like apples.","Маған алма ұнайды."],["I don't like milk.","Маған сүт ұнамайды."],["Do you like cats? — Yes, I do.","Саған мысық ұнай ма? — Иә."]]],
+    ["Күн тәртібі",[["I get up at 7 o'clock.","Мен сағат 7-де тұрамын."],["I go to school.","Мен мектепке барамын."],["I go to bed at 9.","Мен сағат 9-да ұйықтаймын."]]],
+    ["Сұрау",[["What is this? — It is a pen.","Бұл не? — Бұл қалам."],["Where is the cat? — It is in the box.","Мысық қайда? — Қораптың ішінде."],["Can you help me? — Yes, I can.","Маған көмектесесің бе? — Иә."]]]];
+  v.innerHTML=`<div class="top"><h2>Кітапша</h2><span class="mut">Кез келген жерді бас: дауыстап оқылады</span></div>
+  <div class="card tape"><h3>Әліпби (The alphabet)</h3><div class="abc">${abc.map(l=>`<button data-say="${l}">${l}${l.toLowerCase()}</button>`).join("")}</div>
+  <h3 style="margin-top:18px">Дауысты дыбыстар</h3><div class="row">${vow.map(([a,w])=>`<button class="btn g en" style="font-size:24px" data-say="${w}">${a} · ${w}</button>`).join("")}</div></div>
+  <div class="grid2 sec">${ph.map(([t,l])=>`<div class="card"><h3>${t}</h3>${l.map(e=>`<div class="ex">${spk(e[0],1)}<div><div class="en">${esc(e[0])}</div><div class="mut">${esc(e[1])}</div></div></div>`).join("")}</div>`).join("")}
+  <div class="card"><h3>Бұрыс етістіктер</h3><table><thead><tr><th>Бүгін (V1)</th><th>Кеше (V2)</th><th>V3</th></tr></thead><tbody>${irr.map(r=>`<tr>${r.map(c=>`<td class="en" style="font-size:20px"><button class="btn g en" style="min-height:40px;padding:4px 10px;font-size:20px" data-say="${c}">${c}</button></td>`).join("")}</tr>`).join("")}</tbody></table></div></div>
+  <div class="card sec"><h3>Ережелердің бәрі</h3>${Object.keys(TAGN).filter(t=>!["v","lis","read","write","spell"].includes(t)).map(t=>`<details style="margin:8px 0"><summary>${esc(TAGN[t])}</summary><p style="margin:6px 0 0">${esc(RULES[t])}</p></details>`).join("")}</div>`;
+  v.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>say(b.dataset.say));
+}
+
+/* ---------- қорытынды тест ---------- */
+function test(){
+  const t=S.test;
+  v.innerHTML=`<div class="stage"><div class="card tape"><h2>Қорытынды тест</h2>
+  <p>Барлық 20 күннің тақырыптарынан 30 сұрақ: сөздік, грамматика, тыңдалым, оқылым, жазылым (әрқайсысынан 6). Тест кезінде жауап бірден көрсетілмейді, соңында бәрі тексеріліп, қай дағды әлсіз екені шығады.</p>
+  ${t?`<h3>Соңғы нәтиже (${esc(t.date)}): ${t.ok} / ${t.tot}</h3>${skillBars(t.by)}`:""}
+  <button class="btn r" id="go">Тестті бастау</button></div></div>`;
+  $("go").onclick=()=>{const pool=Object.values(ALL).filter(x=>graded(x)&&x.t!=="match"&&x.t!=="speak");let list=[];
+    ["v","g","l","r","w"].forEach(k=>list.push(...shuf(pool.filter(x=>x.sk===k)).slice(0,6)));
+    start("test",shuf(list),null,"A1")}
+}
+
+/* ---------- ата-анаға ---------- */
+function parent(){
+  const tot=Object.values(S.done).reduce((a,d)=>a+(d.min||0),0);
+  v.innerHTML=`<div class="top"><h2>Ата-анаға</h2></div>
+  <div class="grid2"><div class="card tape"><h3>Баланың аты</h3><div class="row"><input class="inp" id="nm" style="font-size:18px;flex:1" value="${esc(S.name)}" placeholder="мысалы, Аружан"><button class="btn b" id="sv">Сақтау</button></div>
+   <p style="margin-top:16px"><b>${Object.keys(S.done).length}</b> / 20 сабақ өтілді · <b>${Object.keys(S.hw).length}</b> үй жұмысы тапсырылды · барлығы ~${tot} мин</p>
+   <p class="mut" style="font-size:14px">Қалай қолдану керек: күніне бір сабақ (30 мин), кешке сол күннің үй жұмысы (5–7 мин). Аптасына бір рет «Қателер дәптерін» ашып, қателерді түзетіңіз. 20-күннен кейін қорытынды тест.</p></div>
+  <div class="card"><h3>Дағдылар (бірінші жауап бойынша)</h3>${skillBars(S.sk)}
+   ${S.test?`<p style="margin-top:12px">Қорытынды тест: <b>${S.test.ok} / ${S.test.tot}</b> (${esc(S.test.date)})</p>`:""}</div></div>
+  <div class="card sec"><h3>Күндер бойынша</h3><div class="scroll"><table><thead><tr><th>Күн</th><th>Сабақ</th><th>Үй жұмысы</th></tr></thead><tbody>
+  ${DAYS.map(d=>{const a=S.done[d.n],h=S.hw[d.n];return `<tr><td><b>${d.n}.</b> ${esc(d.kk)}</td><td>${a?`<span class="stars">${stars(a.stars)}</span> ${a.ok}/${a.tot}<div class="mut" style="font-size:13px">${esc(a.date)}</div>`:'<span class="mut">—</span>'}</td>
+   <td>${h?`<details><summary>${h.ok}/${h.tot} <span class="mut" style="font-weight:400;font-size:13px">${esc(h.date)}</span></summary>${h.items.map(r=>`<div style="font-size:14px;margin:4px 0"><span class="${r.ok?"okc":"noc"}">${r.ok?"✓":"✗"}</span> ${esc(r.q)} → <span class="en">${esc(r.g)}</span>${r.ok?"":` <span class="mut">(дұрысы: ${esc(r.r)})</span>`}</div>`).join("")}</details>`:'<span class="mut">—</span>'}</td></tr>`}).join("")}
+  </tbody></table></div></div>
+  <div class="card sec"><h3>Прогресті өшіру</h3><p class="mut">Барлық жұлдыздар, үй жұмыстары мен қателер өшеді.</p><button class="btn g" id="rs">Бәрін өшіру</button></div>`;
+  $("sv").onclick=()=>{S.name=$("nm").value.trim().slice(0,40);save();$("sv").textContent="Сақталды ✓"};
+  $("rs").onclick=()=>{const b=$("rs");if(b.dataset.c){S=blank();save();parent()}else{b.dataset.c=1;b.textContent="Иә, бәрін өшіремін";b.classList.replace("g","r")}};
+}
+
+/* ---------- маршрут ---------- */
+function route(){
+  clearInterval(timer);if(listening&&DIC)DIC.stop().catch(()=>{});Q=null;
+  const h=location.hash.slice(1)||"home",m=h.match(/^(day|hw)-(\d+)$/);
+  document.querySelectorAll("#nav a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+h||(h==="home"&&a.getAttribute("href")==="#home")||(m&&a.getAttribute("href")==="#home")));
+  if(m){const d=DAYS[+m[2]-1];if(!d){location.hash="home";return}
+    if(m[1]==="day")start("lesson",d.lesson,d.n,d.en);
+    else{if(!S.done[d.n]){v.innerHTML=`<div class="stage"><div class="card tape"><h2>${d.n}-күннің үй жұмысы</h2><p>Алдымен сабақты өтіп ал, сосын үй жұмысы ашылады.</p><div class="row"><a class="btn r" href="#day-${d.n}" style="text-decoration:none">Сабаққа өту</a><button class="btn g" id="anyway">Бәрібір бастау</button></div></div></div>`;$("anyway").onclick=()=>start("hw",d.hw,d.n,d.en)}
+      else start("hw",d.hw,d.n,d.en)}}
+  else if(h==="mistakes")mistakes();else if(h==="book")book();else if(h==="test")test();else if(h==="parent")parent();else home();
+  window.scrollTo({top:0});
+}
+addEventListener("hashchange",route);
+route();
+}
+</script>
+</body>
+</html>
